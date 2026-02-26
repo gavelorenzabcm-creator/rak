@@ -1,0 +1,9 @@
+# Offline Gym Management System - Dependencies
+# Python 3.8+ required
+
+PyQt5>=5.15.0          # Desktop UI framework
+matplotlib>=3.5.0      # Charts and graphs
+Pillow>=9.0.0          # Image handling (member photos)
+reportlab>=3.6.0       # PDF report generation
+openpyxl>=3.0.0        # Excel export
+cryptography>=41.0.0   # Password encryption, data encryption
